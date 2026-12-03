@@ -1,6 +1,6 @@
 # Vice City Monthly - Multiplayer (40 players)
 
-A real-time, GTA-inspired, corporate-friendly browser quiz for up to 60 players. One host creates a room and shares the website URL and six-character room code. Players join on their own phones or laptops. The host starts, reveals, and advances three missions. Scores update live (+100 per correct answer).
+A real-time, GTA-inspired, corporate-friendly browser quiz for up to 60 players. To host, enter `HOSTMO` in the room-code field; players join using `MONTHLY`. Only one room can use these fixed codes at a time. The host can restart the game to clear the room and remove all players. Part 1 has three unscored questions: the mood check and two bonus questions. Each Part 1 answer has a mood label; after Part 1, each team's most common mood label is shown in Tunisian Darija, with ties shown as mixed moods. Part 2 contains the scored quiz questions. The host starts, reveals, and advances each question. The page uses the supplied `public/giphy (2).gif` as its animated background.
 
 ## Run locally
 
