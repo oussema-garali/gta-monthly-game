@@ -4,10 +4,12 @@ const questions=[
 ['If your mood were a Wi-Fi signal today, what would it be?', ['Full bars, zero lag 📶','One bar, but it’s connecting! 🌤️','Buffering... buffering... 😵‍💫','Airplane mode, and loving it ✈️','Sleep mode, please don’t wake me 💤'],null,18],
 ['Surprise! The team gets a free day off. What’s your first move?', ['Throw a party 🎉','Plan the perfect day 🗺️','Check emails “just in case” 📧','Slow morning, good music, no plans 🎧','Nap, then nap again 😴'],null,15],
 ['Pick your team’s mascot.', ['Rocket-powered unicorn 🦄','Sunflower with sunglasses 🌻','Squirrel on triple espresso 🐿️','Sloth in a hammock 🦥','Yawning panda 🐼'],null,15],
-['The dashboard shows zero rows. Your first move?', ['Delete the dashboard','Check filters and source refresh','Restart every laptop','Blame the printer'],1,22],
-['A query is mysteriously slow. What should you inspect first?', ['Execution plan','Desktop wallpaper','Email signature','Coffee machine'],0,22],
-['You have 40 tabs open. What is your best survival strategy?', ['Open 40 more','Share your entire desktop','Close distractions and share one window','Turn off the screen'],2,22],
-['A report has inconsistent totals. What should you check?', ['Font size','Aggregation and filters','Mouse sensitivity','Meeting background'],1,22]
+['You find 10,000 duplicate rows in a table. What should you do first?', ['Delete the whole table and hope for the best','Back up the data and find out why the duplicates appeared','Ask the duplicates to leave politely','Print them all and count by hand'],1,22],
+['A Salesforce Flow is running on its own and nobody knows why. What should you check?', ['The office plant','Delete the org',"The Flow's trigger, entry conditions, and debug logs",'Ask the coffee machine'],2,22],
+['The cloud bill is double this month. What should you inspect first?', ['The moon phase','Cost reports and resources that are still running','Unplug your home router','Ask the clouds to rain less'],1,22],
+['All tests pass on the first run, which is suspicious. What should you verify?', ['Whether the tests actually run and have real assertions','Whether the keyboard has RGB lights','Deploy on Friday evening to celebrate','Delete the test folder to be safe'],0,22],
+['A client sends an "Urgent" ticket at 5:59 PM. What should you do first?', ['Pretend the Wi-Fi is down','Reply with only a meme','Acknowledge it and check its severity against the SLA','Move it to "Next year"'],2,22],
+['You have 40 tabs open. What is your best survival strategy?', ['Open 40 more','Share your entire desktop','Close distractions and share one window','Turn off the screen'],2,22]
 ].map((q,i)=>({id:i,prompt:q[0],options:q[1],correct:q[2],seconds:q[3],bonus:i===1||i===2}));
 const moodLabels=[['فرحان ومتحمّس','متفائل','مضغوط','رايق','تعبان'],['فرحان ومتحمّس','متفائل','مضغوط','رايق','تعبان'],['فرحان ومتحمّس','متفائل','مضغوط','رايق','تعبان']];
 const events=[{name:'DOUBLE XP',detail:'Correct answers earn double XP this round!',multiplier:2},{name:'LUCKY DROP',detail:'Everyone answering this round earns +25 XP!',participation:25},{name:'CHAOS MODE',detail:'Speed bonus increased this round!',speed:2}];
